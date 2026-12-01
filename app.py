@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
 	print("Hello Junaid")
-return jsonify(status="ok")
+	return jsonify(status="ok")
 
 if __name__ == "__main__":
-app.run(port=5000)
+	app.run(port=5000)
